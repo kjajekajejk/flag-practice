@@ -1,0 +1,15 @@
+body{
+    margin: 0 auto;
+}
+
+.box {
+box-sizing: border-box;
+/* width: auto; */
+height: 33.33vh;
+/* margin: auto; */
+}
+
+/* width auto is the default for body so no need to mention it in a class */
+/* margin auto is used when you want to center a box that is narrower than the screen */
+/* margin 0 auto is basically like 0 top-bottom margin and auto on left-right so it does the same thing */
+/* On a full-width box (width: auto), leftover space is 0px, so margin: auto turns into 0px (which is why body { margin: auto; } acted identical to body { margin: 0; }). */

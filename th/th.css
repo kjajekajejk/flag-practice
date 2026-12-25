@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+}
+
+.red {
+  box-sizing: border-box;
+  height: 100vh;
+  padding: 16.67vh 0;
+}
+
+.white {
+  padding: 16.67vh 0;
+}
+
+.blue {
+  padding: 16.67vh 0;
+}
+
+/* another method- */
+/* .red: box-sizing: border-box; height: 100vh; padding: 16.67vh 0; → leaves 66.66vh hole
+
+.white: box-sizing: border-box; height: 100%; padding: 16.67vh 0; → fills 66.66vh, leaves 33.32vh hole
+
+.blue: height: 100%; → fills the 33.32vh hole */

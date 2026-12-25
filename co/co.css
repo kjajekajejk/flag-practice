@@ -1,0 +1,11 @@
+body {
+    margin: 0 auto;
+}
+
+.box.yellow {
+    height: 50vh;
+}
+
+.box {
+    height: 25vh;
+}
